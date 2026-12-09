@@ -7,24 +7,26 @@
 
 
 ## About Me  
-I’m a final-year Network & Telecommunications Engineering student, specializing in networking and cybersecurity. With hands-on experience in network infrastructure, security operations, threat detection and incident response, I strive to build highly-secure, resilient systems. I am actively seeking a PFE (end-of-studies) internship to apply and expand my skills in real-world environments.
-
+Network & Telecommunications engineer with hands-on experience across IT infrastructure, Cloud and virtualization, cybersecuriity and systems administration.
+I like working at the intersection of two fields that are too often treated separately: building infrastructure, and securing it from the ground up. My hands-on experience spans Zero Trust architecture design and MITRE ATT&CK-based risk analysis, firewall and VPN configuration, and cloud environments built with Docker, Kubernetes, Ansible, and security scanning. I also maintain a personal SOC lab (Wazuh, ELK, Suricata) to keep learning by doing.
+ 
+Certified CCNA and FortiGate 7.6 Operator, and currently working toward AZ-104.
+ 
+Always up for a conversation about infrastructure, security, or the many ways they overlap.
 ---
 
 ## 🎯 My Focus  
 - **Network & Infrastructure**: Designing, building and securing LAN/WLAN environments using switching, routing, segmentation, firewalls and VPNs.  
-- **Cybersecurity & Threat Defence**: Developing SOC L1 capabilities, creating detection / response workflows, implementing endpoint and network monitoring, threat hunting and mitigation.  
-- **Professional Growth & Collaboration**: Final-year engineering student actively seeking a PFE internship to apply my skills in real-world environments, collaborate with teams and deliver meaningful security & network projects.  
-
+- **Cybersecurity & Threat Defence**: Developing SOC L2 capabilities, creating detection / response workflows, implementing endpoint and network monitoring, threat hunting and mitigation.  
 ---
 
 ## Technical skills  
-- **Languages & Scripting**: C · Java · Python · Bash · PowerShell  
-- **Networks & Infrastructure**: LAN/WAN · VLAN · TCP/IP · EIGRP · OSPF · RIP · STP · ACLs · DNS · DHCP · NAT/PAT · VPN · MPLS · HTTP/HTTPS · FTP · SNMP · Syslog · Wireshark · Active Directory · Cloud
-  
-- **Cybersecurity**: Nmap · Burp Suite · Wireshark · Wazuh/ELK · Suricata · SOAR · Threat Analysis  · Splunk
-
-
+- **Cybersecurity** : SIEM, IDS/IPS, Wazuh, ELK, Suricata, Snort, MITRE ATT\&CK, ISO 27001, Wireshark, Nmap, Burp Suite, Hydra, Metasploit
+- **Networks & Infrastructure** : OSPF, EIGRP, BGP, RIP, NAT/PAT, MPLS, ACLs, VLAN, STP, TCP/IP, DNS, DHCP, Firewalls, FortiGate, WatchGuard, VPN, Zero Trust, TLS/SSL
+- **Cloud, Virtualization, Iac & Monitoring** :  Microsoft Azure, OCI, VMware, VirtualBox, Hyper-V, Docker, Kubernetes, Ansible, Portainer, Prometheus, Grafana
+- **Languages & Scripting** : Java, Python, Bash
+- **Systems** : Linux, Debian, Windows, Windows Server 2022
+- 
 ---
 
 ## Let’s Connect & get in touch
@@ -38,10 +40,6 @@ I’m a final-year Network & Telecommunications Engineering student, specializin
   <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
 </a>
 <br>
-
----
-## Stats
-![Douaa's GitHub stats](https://github-readme-stats.vercel.app/api?username=Douaa03&show_icons=true&theme=tokyonight)
 
   
 Thanks for visiting my profile. Let’s build secure, connected, and optimized infrastructures together.  
