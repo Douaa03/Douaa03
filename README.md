@@ -9,10 +9,8 @@
 ## About Me  
 Network & Telecommunications engineer with hands-on experience across IT infrastructure, Cloud and virtualization, cybersecuriity and systems administration.
 I like working at the intersection of two fields that are too often treated separately: building infrastructure, and securing it from the ground up. My hands-on experience spans Zero Trust architecture design and MITRE ATT&CK-based risk analysis, firewall and VPN configuration, and cloud environments built with Docker, Kubernetes, Ansible, and security scanning. I also maintain a personal SOC lab (Wazuh, ELK, Suricata) to keep learning by doing.
- 
 Certified CCNA and FortiGate 7.6 Operator, and currently working toward AZ-104.
- 
-Always up for a conversation about infrastructure, security, or the many ways they overlap.
+
 ---
 
 ## 🎯 My Focus  
@@ -26,7 +24,6 @@ Always up for a conversation about infrastructure, security, or the many ways th
 - **Cloud, Virtualization, Iac & Monitoring** :  Microsoft Azure, OCI, VMware, VirtualBox, Hyper-V, Docker, Kubernetes, Ansible, Portainer, Prometheus, Grafana
 - **Languages & Scripting** : Java, Python, Bash
 - **Systems** : Linux, Debian, Windows, Windows Server 2022
-- 
 ---
 
 ## Let’s Connect & get in touch
